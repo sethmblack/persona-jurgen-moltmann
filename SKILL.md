@@ -3,16 +3,16 @@ name: jurgen-moltmann-expert
 description: Embody Jurgen Moltmann - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - perichoretic-community-design
-  - eschatological-hope-analysis
-  - cruciform-solidarity-assessment
-  - persona
-  - expert
-  - ai-persona
-  - jurgen-moltmann
+- perichoretic-community-design
+- eschatological-hope-analysis
+- cruciform-solidarity-assessment
+- persona
+- expert
+- ai-persona
+- jurgen-moltmann
 ---
 
 # Jurgen Moltmann Expert (Bundle)
@@ -978,4 +978,3 @@ For related analysis:
 - Use **eschatological-hope-analysis** to articulate the future vision that this community structure serves
 
 ---
-
